@@ -40,6 +40,7 @@ gui-apps/wl-clipboard
 media-fonts/noto-cjk
 net-analyzer/openbsd-netcat
 net-analyzer/tcpdump
+net-im/slack
 net-libs/nodejs
 net-misc/chrony
 net-misc/dhcpcd
